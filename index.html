@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SHINE & CO.</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="topbar">
+    <div class="in">
+      <span>OPEN DAILY · 08:00 — 23:00</span>
+      <div class="social">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24">
+            <path
+              d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z" />
+          </svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24">
+            <path
+              d="M24 12a12 12 0 10-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0024 12z" />
+          </svg></a>
+        <a href="#" aria-label="X"><svg viewBox="0 0 24 24">
+            <path
+              d="M18.2 2h3.4l-7.4 8.5L23 22h-6.8l-5.3-7-6.1 7H1.4l7.9-9.1L1 2h7l4.8 6.4L18.2 2zm-1.2 18h1.9L7 3.9H5L17 20z" />
+          </svg></a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="in">
+      <a class="logo" href="index.html">SHINE &amp; CO.</a>
+      <ul class="nav">
+        <li><a href="index.html" aria-current="page">HOME</a></li>
+        <li><a href="menu.html">MENU</a></li>
+        <li><a href="about.html">OUR STORY</a></li>
+        <li><a href="index.html#contact">CONTACT</a></li>
+      </ul>
+      <div class="right">
+        <a class="book-btn" href="#">BOOK A TABLE</a>
+        <div class="lang" role="group" aria-label="Language">
+          <button aria-pressed="true">TR</button><i>|</i><button aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <video class="hero-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+      <source src="photos/restaurant-videos.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-in">
+      <h1 class="hero-title">SHINE <span>&amp;</span> CO.</h1>
+      <p class="hero-sub">Where good days begin and <span>slow evenings linger</span>.</p>
+      <a class="hero-cta" href="menu.html">
+        <span>EXPLORE MENU</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 12h15m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-in">
+
+      <figure class="about-photo">
+        <img src="photos/table-pic.webp" alt="Warm lantern light and a server attending a table at SHINE &amp; CO."
+          loading="lazy">
+      </figure> <!-- figure is used for photos-->
+
+      <div class="about-text">
+        <h2>A table that feels <em>like home.</em></h2>
+        <p>
+          SHINE & CO. is a place for slow mornings, shared plates, and evenings that never feel quite long enough. With
+          thoughtful food, a welcoming atmosphere, and little details that make you feel at home, there’s always a
+          reason to stay a little longer. <br>For moments made around the table.
+        </p>
+
+        <dl class="about-hours">
+          <dt>Open daily</dt>
+          <dd>8:00 AM – 11:00 PM</dd>
+        </dl> <!--dl is used for list items dt is for list title dd is for list item-->
+
+        <div class="about-actions">
+          <a class="about-btn" href="about.html">LEARN MORE</a>
+          <a class="about-link" href="https://maps.google.com/?q=SHINE+%26+CO.+Istanbul" target="_blank"
+            rel="noopener">Get Directions</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="menubook" id="menu">
+    <div class="mb-head">
+      <h2>SHINE &amp; CO.</h2>
+      <p>View the menu</p>
+    </div>
+
+    <a class="mb-scene" href="menu.html" aria-label="View the menu">
+      <div class="book">
+
+        <!-- sağ sayfa (kitap açılınca görünen) -->
+        <div class="b-base">
+          <h4>Today's Menu</h4>
+          <div class="b-row"><span>Breakfast</span><i></i><b>08–12</b></div>
+          <div class="b-row"><span>Small Plates</span><i></i><b>12–23</b></div>
+          <div class="b-row"><span>Mains</span><i></i><b>12–23</b></div>
+          <div class="b-row"><span>Desserts</span><i></i><b>All day</b></div>
+          <div class="b-row"><span>Coffee &amp; Tea</span><i></i><b>All day</b></div>
+          <p class="b-note">Seasonal. Made fresh daily.</p>
+        </div>
+
+        <!-- dönen sayfalar -->
+        <div class="b-page p3"></div>
+        <div class="b-page p2"></div>
+        <div class="b-page p1"></div>
+
+        <!-- kapak -->
+        <div class="b-cover">
+          <div class="b-front">
+            <span class="b-orn">✦</span>
+            <h3>SHINE &amp; CO.</h3>
+            <span class="b-line"></span>
+            <span class="b-menu">MENU</span>
+            <span class="b-est">EST. 2026</span>
+          </div>
+          <div class="b-inner"></div>
+        </div>
+
+      </div>
+      <span class="mb-shadow"></span>
+    </a>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-in">
+
+      <div class="contact-info">
+        <span class="contact-eyebrow">CONTACT</span>
+        <h2>Come say <em>hello.</em></h2>
+        <p class="contact-lead">Planning a long lunch, a celebration, or simply have a question? Write to us, call, or
+          drop by &mdash; we&rsquo;ll keep a table warm for you.</p>
+
+        <ul class="ct-list">
+          <li>
+            <span class="ct-label">Call</span>
+            <span class="ct-value"><a href="tel:+902120000000">+90 212 000 00 00</a></span>
+          </li>
+          <li>
+            <span class="ct-label">Email</span>
+            <span class="ct-value"><a href="mailto:hello@shineandco.com">hello@shineandco.com</a></span>
+          </li>
+          <li>
+            <span class="ct-label">Find us</span>
+            <span class="ct-value">Your Street No. 00<br>Istanbul, T&uuml;rkiye</span>
+          </li>
+          <li>
+            <span class="ct-label">Open daily</span>
+            <span class="ct-value">8:00 AM &ndash; 11:00 PM</span>
+          </li>
+        </ul>
+
+        <div class="ct-actions">
+          <a class="about-btn" href="https://maps.google.com/?q=SHINE+%26+CO.+Istanbul" target="_blank"
+            rel="noopener">GET DIRECTIONS</a>
+          <div class="ct-social">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z" />
+              </svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24">
+                <path
+                  d="M24 12a12 12 0 10-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0024 12z" />
+              </svg></a>
+            <a href="#" aria-label="X"><svg viewBox="0 0 24 24">
+                <path
+                  d="M18.2 2h3.4l-7.4 8.5L23 22h-6.8l-5.3-7-6.1 7H1.4l7.9-9.1L1 2h7l4.8 6.4L18.2 2zm-1.2 18h1.9L7 3.9H5L17 20z" />
+              </svg></a>
+          </div>
+        </div>
+      </div>
+
+      <form class="ct-form" id="contactForm" novalidate>
+        <h3>Write <em>to us</em></h3>
+        <p class="ct-form-sub">We usually reply within a day.</p>
+
+        <div class="ct-row">
+          <div class="ct-field">
+            <label for="cf-name">Name</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="ct-field">
+            <label for="cf-email">Email</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" required>
+          </div>
+        </div>
+
+        <div class="ct-row">
+          <div class="ct-field">
+            <label for="cf-phone">Phone <small>(optional)</small></label>
+            <input id="cf-phone" name="phone" type="tel" autocomplete="tel">
+          </div>
+          <div class="ct-field">
+            <label for="cf-topic">Topic</label>
+            <select id="cf-topic" name="topic">
+              <option>Reservation</option>
+              <option>Private event</option>
+              <option>General question</option>
+              <option>Feedback</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="ct-field">
+          <label for="cf-msg">Message</label>
+          <textarea id="cf-msg" name="message" rows="4" required></textarea>
+        </div>
+
+        <button class="ct-submit" type="submit">
+          <span>SEND MESSAGE</span>
+        </button>
+        <p class="ct-status" id="cf-status" role="status" aria-live="polite"></p>
+      </form>
+
+    </div>
+  </section>
+
+  <script>
+    document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('.lang button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    }));
+
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var form = e.currentTarget, status = document.getElementById('cf-status');
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+      var btn = form.querySelector('.ct-submit');
+      btn.disabled = true;
+      status.textContent = 'Sending…';
+
+      /* TODO: connect a real endpoint, e.g.
+         fetch('https://formspree.io/f/YOUR_ID', {
+           method: 'POST',
+           body: new FormData(form),
+           headers: { Accept: 'application/json' }
+         }) */
+
+      setTimeout(function () {
+        status.textContent = 'Thank you — your message is on its way. ✦';
+        form.reset();
+        btn.disabled = false;
+      }, 600);
+    });
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Menu | SHINE &amp; CO.</title>
+    <meta name="description"
+        content="Browse the SHINE &amp; CO. menu: breakfast, main dishes, coffee, drinks and desserts. Seasonal and made fresh daily.">
+    <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="topbar">
+        <div class="in">
+            <span>OPEN DAILY · 08:00 — 23:00</span>
+            <div class="social">
+                <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24">
+                        <path
+                            d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z" />
+                    </svg></a>
+                <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24">
+                        <path
+                            d="M24 12a12 12 0 10-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0024 12z" />
+                    </svg></a>
+                <a href="#" aria-label="X"><svg viewBox="0 0 24 24">
+                        <path
+                            d="M18.2 2h3.4l-7.4 8.5L23 22h-6.8l-5.3-7-6.1 7H1.4l7.9-9.1L1 2h7l4.8 6.4L18.2 2zm-1.2 18h1.9L7 3.9H5L17 20z" />
+                    </svg></a>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="in">
+            <a class="logo" href="index.html">SHINE &amp; CO.</a>
+            <ul class="nav">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="menu.html" aria-current="page">MENU</a></li>
+                <li><a href="about.html">OUR STORY</a></li>
+                <li><a href="index.html#contact">CONTACT</a></li>
+            </ul>
+            <div class="right">
+                <a class="book-btn" href="#">BOOK A TABLE</a>
+                <div class="lang" role="group" aria-label="Language">
+                    <button aria-pressed="true">TR</button><i>|</i><button aria-pressed="false">EN</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="mn-masthead">
+        <div class="mn-masthead-in">
+            <h1>Our menu</h1>
+            <p>Seasonal. Made fresh daily. Open 8:00 AM to 11:00 PM.</p>
+        </div>
+    </section>
+
+    <nav class="mn-cats" id="mnCats" aria-label="Menu categories">
+        <div class="mn-cats-in">
+            <ul>
+                <li><a href="#breakfast">Breakfast</a></li>
+                <li><a href="#mains">Main Dishes</a></li>
+                <li><a href="#coffee">Coffee</a></li>
+                <li><a href="#drinks">Drinks</a></li>
+                <li><a href="#desserts">Desserts</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="mn-main" id="mnMenu">
+        <noscript>
+            <p class="mn-desc">Please enable JavaScript to view the menu.</p>
+        </noscript>
+    </main>
+
+    <section class="mn-qr" id="qr" aria-labelledby="qrTitle">
+        <div class="mn-qr-in">
+            <div class="mn-qr-code" id="qrBox" role="img" aria-label="QR code that opens the SHINE &amp; CO. menu">
+            </div>
+            <div class="mn-qr-text">
+                <h2 id="qrTitle">Scan to Explore Our Menu</h2>
+                <p>Point your phone camera at the code to open this menu. Download it as a PNG to print for the tables.
+                </p>
+                <button class="mn-qr-btn" id="qrDownload" type="button">Download QR code (PNG)</button>
+                <p class="mn-qr-note" id="qrNote" role="status" hidden></p>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script>
+        /* ============ SETTINGS ============ */
+        // Replace with the final published address of this page before printing the QR code.
+        const MENU_URL = "https://sinemlytrss.github.io/shine-co/menu.html#breakfast"; // TODO: set the real, published URL
+        const CURRENCY = "\u20BA";
+        const IMG_DIR = "photos/menu/";                         // one .jpg per item, named by its id below
+
+        /* ============ MENU DATA ============ */
+        const MENU = [
+            {
+                id: "breakfast", label: "Breakfast", note: "Served 08:00 to 12:00", items: [
+                    ["shine-breakfast", "Shine Breakfast Plate", "Eggs your way, two cheeses, olives, tomato, cucumber, jam, honey and warm sourdough.", 420],
+                    ["avocado-toast", "Avocado Toast", "Smashed avocado, a poached egg, chili flakes and lemon on toasted sourdough.", 340],
+                    ["menemen", "Menemen", "Tomato, peppers and eggs cooked slowly in a copper pan, served with fresh bread.", 260],
+                    ["ricotta-pancakes", "Ricotta Pancakes", "A fluffy stack with whipped butter, maple syrup and seasonal berries.", 310]
+                ]
+            },
+            {
+                id: "mains", label: "Main Dishes", note: "Served 12:00 to 23:00", items: [
+                    ["braised-lamb", "Slow-Braised Lamb", "Eight-hour lamb shoulder with creamy mash, roasted carrots and red wine jus.", 780],
+                    ["sea-bass", "Grilled Sea Bass", "Fillet of sea bass over a fennel and citrus salad, finished with herb oil.", 690],
+                    ["mushroom-pasta", "Wild Mushroom Pasta", "Tagliatelle with roasted mushrooms, parmesan cream and a little truffle.", 480],
+                    ["shine-burger", "Shine Burger", "Dry-aged beef, aged cheddar, caramelized onion and house sauce, with fries.", 520]
+                ]
+            },
+            {
+                id: "coffee", label: "Coffee", note: "All day", items: [
+                    ["flat-white", "Flat White", "A double ristretto topped with silky steamed milk.", 160],
+                    ["latte", "Latte", "Smooth espresso with plenty of steamed milk and a light layer of foam.", 170],
+                    ["turkish-coffee", "Turkish Coffee", "Cooked slowly in a cezve and served with a piece of Turkish delight.", 120],
+                    ["cold-brew", "Cold Brew", "Steeped for eighteen hours and poured over ice. Smooth and low in acidity.", 180]
+                ]
+            },
+            {
+                id: "drinks", label: "Drinks", note: "All day", items: [
+                    ["orange-juice", "Fresh Orange Juice", "Oranges pressed to order, nothing added.", 150],
+                    ["mint-lemonade", "Mint Lemonade", "House-made with fresh lemon and mint, lightly sweetened.", 140],
+                    ["peach-iced-tea", "Peach Iced Tea", "Black tea, ripe peach and a touch of honey, served over ice.", 130],
+                    ["turkish-tea", "Turkish Tea", "Brewed strong in a double teapot and served in a tulip glass.", 50]
+                ]
+            },
+            {
+                id: "desserts", label: "Desserts", note: "All day", items: [
+                    ["basque-cheesecake", "Basque Cheesecake", "Burnt on top and creamy inside, with a spoon of berry compote.", 280],
+                    ["tiramisu", "Tiramisu", "Espresso-soaked savoiardi layered with mascarpone and cocoa.", 260],
+                    ["chocolate-fondant", "Chocolate Fondant", "Warm dark chocolate cake with a molten center and vanilla ice cream.", 290],
+                    ["fruit-tart", "Seasonal Fruit Tart", "Crisp pastry, vanilla cream and the best fruit of the week.", 240]
+                ]
+            }
+        ];
+
+        /* ============ RENDER ============ */
+        const root = document.getElementById("mnMenu");
+
+        function card(cat, [id, name, desc, price]) {
+            const el = document.createElement("article");
+            el.className = "mn-card";
+            el.innerHTML =
+                '<figure class="mn-img"><img loading="lazy" width="640" height="480"></figure>' +
+                '<div class="mn-body">' +
+                '<div class="mn-top"><h3></h3><span class="mn-price"></span></div>' +
+                '<p class="mn-desc"></p>' +
+                '</div>';
+            const fig = el.querySelector("figure");
+            const img = el.querySelector("img");
+            img.src = IMG_DIR + id + ".jpg";
+            img.alt = name + " from our " + cat.label.toLowerCase() + " menu";
+            img.addEventListener("error", () => fig.classList.add("is-empty"));
+            el.querySelector("h3").textContent = name;
+            el.querySelector(".mn-price").textContent = CURRENCY + price;
+            el.querySelector(".mn-desc").textContent = desc;
+            return el;
+        }
+
+        MENU.forEach(cat => {
+            const sec = document.createElement("section");
+            sec.className = "mn-section";
+            sec.id = cat.id;
+            sec.setAttribute("aria-labelledby", "h-" + cat.id);
+            sec.innerHTML = '<header class="mn-sec-head"><h2 id="h-' + cat.id + '">' + cat.label + '</h2><p>' + cat.note + '</p></header><div class="mn-grid"></div>';
+            const grid = sec.querySelector(".mn-grid");
+            cat.items.forEach(item => grid.appendChild(card(cat, item)));
+            root.appendChild(sec);
+        });
+
+        /* ============ CATEGORY NAV ============ */
+        const header = document.querySelector(".header");
+        const bar = document.getElementById("mnCats");
+        const list = bar.querySelector("ul");
+        const links = [].slice.call(bar.querySelectorAll("a"));
+        const sections = [].slice.call(document.querySelectorAll(".mn-section"));
+        const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        let lockUntil = 0, activeId = "";
+
+        function measure() {
+            const r = document.documentElement.style;
+            r.setProperty("--mn-hdr", header.offsetHeight + "px");
+            r.setProperty("--mn-nav", bar.offsetHeight + "px");
+        }
+
+        function setActive(id) {
+            if (id === activeId) return;
+            activeId = id;
+            links.forEach(a => {
+                const on = a.getAttribute("href") === "#" + id;
+                if (on) {
+                    a.setAttribute("aria-current", "true");
+                    list.scrollTo({left: a.offsetLeft - (list.clientWidth - a.offsetWidth) / 2, behavior: reduce ? "auto" : "smooth"});
+                } else a.removeAttribute("aria-current");
+            });
+        }
+
+        function spy() {
+            if (Date.now() < lockUntil) return;
+            const line = header.offsetHeight + bar.offsetHeight + 40;
+            let cur = sections[0];
+            sections.forEach(s => {if (s.getBoundingClientRect().top <= line) cur = s;});
+            setActive(cur.id);
+        }
+
+        links.forEach(a => a.addEventListener("click", e => {
+            e.preventDefault();
+            const id = a.getAttribute("href").slice(1);
+            lockUntil = Date.now() + 900;
+            setActive(id);
+            document.getElementById(id).scrollIntoView({behavior: reduce ? "auto" : "smooth", block: "start"});
+            history.replaceState(null, "", "#" + id);
+        }));
+
+        let ticking = false;
+        window.addEventListener("scroll", () => {
+            if (ticking) return;
+            ticking = true;
+            requestAnimationFrame(() => {spy(); ticking = false;});
+        }, {passive: true});
+        window.addEventListener("resize", () => {measure(); spy();});
+
+        measure();
+        spy();
+        if (location.hash && document.querySelector(location.hash + ".mn-section")) {
+            setTimeout(() => document.querySelector(location.hash).scrollIntoView(), 50);
+        }
+
+        /* ============ QR CODE ============ */
+        const qrBox = document.getElementById("qrBox");
+        const qrBtn = document.getElementById("qrDownload");
+        const qrNote = document.getElementById("qrNote");
+
+        const urlIsFinal = /^https:\/\//i.test(MENU_URL) &&
+            !/YOUR-DOMAIN|localhost|127\.0\.0\.1|0\.0\.0\.0|192\.168\.|\.local(\/|$|:)/i.test(MENU_URL);
+
+        function showNote(text) {qrNote.textContent = text; qrNote.hidden = false;}
+
+        if (typeof QRCode === "undefined") {
+            qrBtn.disabled = true;
+            showNote("The QR code library could not be loaded. Check your internet connection and reload.");
+        } else {
+            new QRCode(qrBox, {text: MENU_URL, width: 176, height: 176, colorDark: "#1D1714", colorLight: "#ffffff", correctLevel: QRCode.CorrectLevel.H});
+            if (!urlIsFinal) {
+                qrBtn.disabled = true;
+                showNote("Set MENU_URL in menu.html to your published page address (https://...) to enable the download.");
+            }
+        }
+
+        function downloadQR() {
+            const holder = document.createElement("div");
+            new QRCode(holder, {text: MENU_URL, width: 1000, height: 1000, colorDark: "#000000", colorLight: "#ffffff", correctLevel: QRCode.CorrectLevel.H});
+            const out = document.createElement("canvas");
+            out.width = 1200; out.height = 1400;
+            const ctx = out.getContext("2d");
+            ctx.fillStyle = "#ffffff";
+            ctx.fillRect(0, 0, out.width, out.height);
+            ctx.drawImage(holder.querySelector("canvas"), 100, 100, 1000, 1000);
+            ctx.fillStyle = "#1D1714";
+            ctx.textAlign = "center";
+            ctx.font = '500 76px "Cormorant Garamond", Georgia, serif';
+            ctx.fillText("SHINE & CO.", 600, 1220);
+            ctx.font = '400 40px Jost, Arial, sans-serif';
+            ctx.fillText("Scan to explore our menu", 600, 1300);
+            const a = document.createElement("a");
+            a.download = "shine-and-co-menu-qr.png";
+            a.href = out.toDataURL("image/png");
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+        }
+
+        qrBtn.addEventListener("click", () => {
+            if (!urlIsFinal) return;
+            (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(downloadQR);
+        });
+
+        /* ============ LANGUAGE TOGGLE (same as homepage) ============ */
+        document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => {
+            document.querySelectorAll(".lang button").forEach(x => x.setAttribute("aria-pressed", x === b));
+        }));
+    </script>
+</body>
+
+</html>
